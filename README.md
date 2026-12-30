@@ -39,7 +39,7 @@
 | Engagement | Typical Scope | Model |
 | --- | --- | --- |
 | **Azure Alerting, IaC & Health Check** | 1–2 weeks | Fixed quote on scope |
-| **Production AI Agents & Entra-Secured MCP Servers** | 2–4 weeks | Fixed quote on scope |
+| **Production AI Agents & Entra MCP** | 2–4 weeks | Fixed quote on scope |
 | **Internal Ops Tooling & Automation** | 2–4 weeks | Fixed quote on scope |
 | **Async CloudOps & AI Retainer** | Async monthly | Monthly retainer |
 
