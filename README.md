@@ -36,12 +36,12 @@
 
 ### Fixed-Fee Sprints
 
-| Engagement | Typical Scope | Guide |
+| Engagement | Typical Scope | Model |
 | --- | --- | --- |
-| **Azure Alerting, IaC & Health Check** | 1–2 weeks | £2,500 fixed |
-| **Production Entra-Secured MCP Server** | 2–3 weeks | £5,500–£9,500 fixed |
-| **Internal Ops Tooling & Automation** | 1–3 weeks | £3,500–£7,500 fixed |
-| **Async CloudOps & AI Retainer** | UK hours | £1,500–£3,000 / mo |
+| **Azure Alerting, IaC & Health Check** | 1–2 weeks | Fixed quote on scope |
+| **Production Entra-Secured MCP Server** | 2–3 weeks | Fixed quote on scope |
+| **Internal Ops Tooling & Automation** | 1–3 weeks | Fixed quote on scope |
+| **Async CloudOps & AI Retainer** | UK hours | Monthly retainer |
 
 ---
 
