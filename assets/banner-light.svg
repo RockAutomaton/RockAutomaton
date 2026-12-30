@@ -9,6 +9,6 @@
 
   <line x1="52" y1="196" x2="1148" y2="196" stroke="#E8E6DF" stroke-width="1"/>
 
-  <text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#525252">FastMCP · Go · .NET 10 · Python · TypeScript · Bicep · Terraform</text>
+  <text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#525252">FastMCP · Go · C#/.NET · Python · TypeScript · Bicep · Terraform</text>
   <text x="1148" y="232" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.6" fill="#9A6324">AI-102 · AZ-204 · DP-203 · DP-300</text>
 </svg>
